@@ -1,0 +1,14 @@
+anthropic>=2.18
+pandas>=2.2
+numpy>=2.0
+scikit-learn>=1.5
+matplotlib>=3.9
+beautifulsoup4>=4.12
+lxml>=5.0
+pydantic>=2.7
+python-dotenv>=1.0
+requests>=2.32
+tabulate>=0.9
+jupyter
+yfinance>=0.2
+statsmodels>=0.14

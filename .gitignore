@@ -1,0 +1,9 @@
+.env
+data/raw/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+data/*log*.txt
+data/*_120.csv
+data/prices.csv
+.claude/

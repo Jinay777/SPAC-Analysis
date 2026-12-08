@@ -1,0 +1,152 @@
+--------------------------------------------------------------------------------
+company                      ClimateRock
+event_type                   extension
+vote_date                    2026-10-29
+v_shares_redeemed            227.0
+v_public_shares_before       nan
+v_public_shares_after        7582.0
+redemption_pct               0.0290690229222691
+rx_redemption_pct            nan
+p_trust_per_share            13.38
+p_non_redemption_agreements  nan
+p_pipe_size_usd              nan
+qa_flags                     shares_disagree
+url_8k                       https://www.sec.gov/Archives/edgar/data/1903392/000121390026113900/ea0310243-8k_climaterock.htm
+proxy_url                    https://www.sec.gov/Archives/edgar/data/1903392/000121390026109822/ea0308677-def14a_climaterock.htm
+--------------------------------------------------------------------------------
+company                      ESGEN Acquisition Corp
+event_type                   extension
+vote_date                    2023-10-20
+v_shares_redeemed            1488000.0
+v_public_shares_before       2896555.0
+v_public_shares_after        1408555.0
+redemption_pct               0.5137137047285483
+rx_redemption_pct            0.1747374710414917
+p_trust_per_share            10.2
+p_non_redemption_agreements  nan
+p_pipe_size_usd              nan
+qa_flags                     pct_disagree
+url_8k                       https://www.sec.gov/Archives/edgar/data/1865506/000119312523261678/d511519d8k.htm
+proxy_url                    https://www.sec.gov/Archives/edgar/data/1865506/000119312523244761/d555344ddef14a.htm
+--------------------------------------------------------------------------------
+company                      INTEGRATED RAIL & RESOURCES ACQUISITION CORP
+event_type                   business_combination
+vote_date                    2025-06-06
+v_shares_redeemed            16528.0
+v_public_shares_before       5792100.0
+v_public_shares_after        5775572.0
+redemption_pct               0.0028535418932684
+rx_redemption_pct            nan
+p_trust_per_share            nan
+p_non_redemption_agreements  nan
+p_pipe_size_usd              nan
+qa_flags                     nan
+url_8k                       https://www.sec.gov/Archives/edgar/data/1854795/000121390025059759/ea0247617-8k425_integrated.htm
+proxy_url                    https://www.sec.gov/Archives/edgar/data/1854795/000121390025036253/ea0238773-02.htm
+--------------------------------------------------------------------------------
+company                      Rosecliff Acquisition Corp I
+event_type                   business_combination
+vote_date                    2023-08-08
+v_shares_redeemed            211136.0
+v_public_shares_before       nan
+v_public_shares_after        nan
+redemption_pct               0.460276074957054
+rx_redemption_pct            nan
+p_trust_per_share            10.08
+p_non_redemption_agreements  nan
+p_pipe_size_usd              nan
+qa_flags                     nan
+url_8k                       https://www.sec.gov/Archives/edgar/data/1833498/000121390023074550/ea184762-8k_rosecliff1.htm
+proxy_url                    https://www.sec.gov/Archives/edgar/data/1833498/000121390023066382/f424b30823_rosecliff.htm
+--------------------------------------------------------------------------------
+company                      ARYA Sciences Acquisition Corp IV
+event_type                   extension
+vote_date                    2024-02-27
+v_shares_redeemed            390815.0
+v_public_shares_before       3505052.0
+v_public_shares_after        3114237.0
+redemption_pct               0.1115004855848073
+rx_redemption_pct            nan
+p_trust_per_share            11.08
+p_non_redemption_agreements  nan
+p_pipe_size_usd              nan
+qa_flags                     nan
+url_8k                       https://www.sec.gov/Archives/edgar/data/1838821/000114036124010192/ny20020899x11_8k.htm
+proxy_url                    https://www.sec.gov/Archives/edgar/data/1838821/000114036124005113/ny20009485x2_def14a.htm
+--------------------------------------------------------------------------------
+company                      Compass Digital Acquisition Corp.
+event_type                   extension
+vote_date                    2023-10-20
+v_shares_redeemed            16045860.0
+v_public_shares_before       21240488.0
+v_public_shares_after        5194628.0
+redemption_pct               0.7554374456933381
+rx_redemption_pct            nan
+p_trust_per_share            10.52
+p_non_redemption_agreements  nan
+p_pipe_size_usd              nan
+qa_flags                     nan
+url_8k                       https://www.sec.gov/Archives/edgar/data/1851909/000149315223037771/form8-k.htm
+proxy_url                    https://www.sec.gov/Archives/edgar/data/1851909/000121390023081033/def14a0923_compassdigi.htm
+--------------------------------------------------------------------------------
+company                      Leo Holdings Corp. II
+event_type                   business_combination
+vote_date                    2023-09-27
+v_shares_redeemed            586767.0
+v_public_shares_before       nan
+v_public_shares_after        nan
+redemption_pct               0.1282280629830129
+rx_redemption_pct            nan
+p_trust_per_share            10.868
+p_non_redemption_agreements  nan
+p_pipe_size_usd              nan
+qa_flags                     type_disagree
+url_8k                       https://www.sec.gov/Archives/edgar/data/1824153/000119312523258476/d358883d8k.htm
+proxy_url                    https://www.sec.gov/Archives/edgar/data/1824153/000119312523242710/d541115ddef14a.htm
+--------------------------------------------------------------------------------
+company                      LAMF Global Ventures Corp. I
+event_type                   business_combination
+vote_date                    2024-04-02
+v_shares_redeemed            2913194.0
+v_public_shares_before       12491949.0
+v_public_shares_after        39422.0
+redemption_pct               0.2332057231421614
+rx_redemption_pct            0.986648450052428
+p_trust_per_share            10.99
+p_non_redemption_agreements  True
+p_pipe_size_usd              nan
+qa_flags                     pct_disagree
+url_8k                       https://www.sec.gov/Archives/edgar/data/1879297/000121390024029373/ea0203135-8k425_lamf1.htm
+proxy_url                    https://www.sec.gov/Archives/edgar/data/1879297/000121390024019635/ea0201086-01.htm
+--------------------------------------------------------------------------------
+company                      Jackson Acquisition Co II
+event_type                   extension
+vote_date                    2026-11-20
+v_shares_redeemed            15580246.0
+v_public_shares_before       23000000.0
+v_public_shares_after        7419754.0
+redemption_pct               0.677402
+rx_redemption_pct            0.6535338087248322
+p_trust_per_share            10.86
+p_non_redemption_agreements  nan
+p_pipe_size_usd              nan
+qa_flags                     pct_disagree
+url_8k                       https://www.sec.gov/Archives/edgar/data/2039058/000121390026124167/ea0313435-8k_jackson2.htm
+proxy_url                    https://www.sec.gov/Archives/edgar/data/2039058/000121390026112923/ea0308350-02.htm
+--------------------------------------------------------------------------------
+company                      GSR II Meteora Acquisition Corp.
+event_type                   business_combination
+vote_date                    2023-06-01
+v_shares_redeemed            3686863.0
+v_public_shares_before       7142019.0
+v_public_shares_after        3455156.0
+redemption_pct               0.5162213934183038
+rx_redemption_pct            nan
+p_trust_per_share            10.38
+p_non_redemption_agreements  True
+p_pipe_size_usd              nan
+qa_flags                     nan
+url_8k                       https://www.sec.gov/Archives/edgar/data/1901799/000119312523178953/d405706d8k.htm
+proxy_url                    https://www.sec.gov/Archives/edgar/data/1901799/000119312523169228/d458375ddefm14a.htm
+
+wrote results/qa_sample.csv - mark each row correct=y/n after checking the 8-K
